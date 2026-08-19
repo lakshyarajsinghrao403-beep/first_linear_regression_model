@@ -1,0 +1,801 @@
+experience_years,age,education_level,job_title,company_size,company_type,location,remote_work,skills_count,salary_inr
+6.9,33,Master's,Backend Engineer,Medium,SaaS,Bangalore,Remote,7.0,2735000
+9.3,36,Bachelor's,ML Engineer,Startup,Healthcare,Bangalore,,7.0,2980000
+6.1,33,Master's,Data Scientist,Large,Product,Delhi NCR,On-site,5.0,2465000
+5.5,30,PhD,Software Engineer,Small,Consulting,Hyderabad,Remote,8.0,1715000
+10.0,38,Master's,Data Engineer,Large,,Kolkata,Hybrid,8.0,3370000
+5.9,43,Master's,Full Stack Engineer,Enterprise,FinTech,Mumbai,On-site,5.0,3425000
+7.7,28,Bachelor's,Software Engineer,Small,Healthcare,Chennai,On-site,4.0,1885000
+7.3,35,Bachelor's,Full Stack Engineer,Medium,FinTech,Mumbai,Hybrid,9.0,3125000
+10.0,34,Bootcamp,Frontend Engineer,Large,Consulting,Chennai,Hybrid,7.0,2395000
+4.9,33,Master's,Frontend Engineer,Medium,Banking,Hyderabad,On-site,7.0,3115000
+12.3,39,Master's,DevOps Engineer,Small,E-commerce,Mumbai,Hybrid,12.0,3610000
+4.0,33,,DevOps Engineer,Startup,E-commerce,Pune,Remote,3.0,1385000
+8.1,39,Bachelor's,Data Engineer,Medium,E-commerce,Kolkata,Remote,8.0,3165000
+7.5,35,Bachelor's,Backend Engineer,Large,Consulting,Bangalore,On-site,7.0,2840000
+3.8,34,Bachelor's,Backend Engineer,Medium,Banking,Mumbai,Hybrid,6.0,3370000
+8.5,27,Bachelor's,ML Engineer,Startup,FinTech,Delhi NCR,Remote,10.0,3300000
+5.1,37,Bootcamp,Software Engineer,Medium,FinTech,Hyderabad,Hybrid,4.0,2800000
+2.9,31,Master's,DevOps Engineer,Medium,Product,Chennai,Hybrid,6.0,2765000
+9.2,39,Bachelor's,Software Engineer,Small,Healthcare,Hyderabad,Hybrid,10.0,2470000
+2.0,24,Bachelor's,Data Scientist,Large,Healthcare,Bangalore,On-site,5.0,1895000
+3.3,27,Bachelor's,Software Engineer,Small,Consulting,Mumbai,Hybrid,5.0,2005000
+6.1,33,PhD,Software Engineer,Medium,SaaS,Pune,On-site,8.0,3120000
+10.0,36,Bachelor's,Frontend Engineer,Enterprise,SaaS,Bangalore,On-site,9.0,3115000
+8.9,36,Master's,Frontend Engineer,Medium,Product,Bangalore,Remote,9.0,2945000
+6.9,37,PhD,Backend Engineer,Large,Banking,Bangalore,Hybrid,8.0,2520000
+1.5,22,Bachelor's,Software Engineer,Startup,FinTech,Delhi NCR,Remote,3.0,2005000
+3.9,34,Master's,Backend Engineer,Small,IT Services,Kolkata,On-site,8.0,1530000
+4.5,31,Diploma,ML Engineer,Startup,Consulting,Mumbai,Remote,8.0,2190000
+2.7,28,Bachelor's,DevOps Engineer,Large,Consulting,Bangalore,Hybrid,6.0,1550000
+1.1,22,Bachelor's,Frontend Engineer,Large,FinTech,Mumbai,On-site,2.0,1515000
+6.3,35,Bootcamp,Backend Engineer,Small,Consulting,Chennai,Remote,7.0,1835000
+9.1,27,Bootcamp,Backend Engineer,Small,Banking,Delhi NCR,On-site,8.0,2600000
+4.3,33,Master's,Full Stack Engineer,Small,E-commerce,Hyderabad,Remote,4.0,2295000
+9.9,31,Master's,DevOps Engineer,Medium,Consulting,Bangalore,Hybrid,8.0,3705000
+1.8,28,Bachelor's,Backend Engineer,Large,E-commerce,Kolkata,Hybrid,2.0,2685000
+2.6,29,PhD,Backend Engineer,Large,SaaS,Chennai,Hybrid,6.0,2585000
+6.2,37,Master's,Software Engineer,Enterprise,SaaS,Bangalore,Hybrid,7.0,3955000
+4.0,30,Bachelor's,Full Stack Engineer,Small,E-commerce,Chennai,On-site,3.0,1380000
+8.6,33,Master's,Data Scientist,Large,Consulting,Bangalore,Hybrid,9.0,2755000
+7.7,32,Diploma,Data Scientist,Medium,Product,Bangalore,Hybrid,7.0,3005000
+4.2,35,PhD,Full Stack Engineer,Small,SaaS,Delhi NCR,On-site,7.0,1915000
+2.0,30,Bachelor's,DevOps Engineer,Enterprise,Banking,Mumbai,On-site,4.0,2460000
+3.9,29,Bachelor's,Software Engineer,Startup,E-commerce,Pune,Remote,4.0,1390000
+7.8,33,Bootcamp,Software Engineer,Large,SaaS,Kolkata,On-site,6.0,1735000
+8.8,30,Bootcamp,Software Engineer,Large,Product,Chennai,Remote,7.0,3730000
+4.0,32,Master's,Frontend Engineer,Enterprise,Banking,Bangalore,Hybrid,6.0,2670000
+1.1,21,Master's,Software Engineer,Medium,Product,Mumbai,Hybrid,5.0,1225000
+1.7,31,Bachelor's,Full Stack Engineer,Small,Product,Delhi NCR,On-site,4.0,2055000
+7.4,34,Bachelor's,Full Stack Engineer,Large,FinTech,Mumbai,Remote,6.0,3130000
+4.2,39,Bachelor's,Backend Engineer,Large,FinTech,Ahmedabad,Remote,5.0,3085000
+4.3,27,Bachelor's,Frontend Engineer,Medium,IT Services,Delhi NCR,Hybrid,11.0,1665000
+2.6,29,Bachelor's,Data Scientist,Large,Consulting,Bangalore,Remote,4.0,2030000
+2.5,35,PhD,Software Engineer,Small,SaaS,Bangalore,Hybrid,4.0,2575000
+9.8,40,Bachelor's,DevOps Engineer,Medium,Banking,Chennai,Hybrid,15.0,3730000
+7.6,32,Bachelor's,Software Engineer,,Healthcare,Ahmedabad,Hybrid,8.0,3050000
+3.5,31,Master's,Software Engineer,Small,IT Services,Bangalore,Remote,3.0,1885000
+5.9,32,Bachelor's,Data Scientist,Medium,FinTech,Bangalore,Hybrid,8.0,3540000
+6.6,34,Bachelor's,Software Engineer,Enterprise,FinTech,Delhi NCR,On-site,5.0,3470000
+15.1,39,Master's,Backend Engineer,Large,Product,Bangalore,Hybrid,13.0,4770000
+2.4,29,Bachelor's,DevOps Engineer,Enterprise,Consulting,Bangalore,Remote,5.0,2360000
+6.6,28,Master's,Data Engineer,Medium,SaaS,Chennai,Remote,6.0,2330000
+9.8,37,Bootcamp,Frontend Engineer,Enterprise,FinTech,Chennai,Hybrid,12.0,3840000
+14.0,42,Bachelor's,Data Engineer,Startup,Consulting,Chennai,On-site,11.0,3140000
+3.4,29,Bootcamp,ML Engineer,Medium,Product,Mumbai,Hybrid,7.0,2450000
+4.1,25,Bootcamp,Data Engineer,Medium,E-commerce,Hyderabad,Remote,7.0,2885000
+8.6,39,PhD,Backend Engineer,Large,Banking,Kolkata,Hybrid,7.0,2675000
+1.5,29,Master's,Data Scientist,Enterprise,Consulting,Hyderabad,Remote,6.0,2925000
+7.0,31,Master's,Full Stack Engineer,Large,Banking,Hyderabad,Remote,10.0,2050000
+18.4,44,Master's,Data Scientist,Large,Healthcare,Chennai,On-site,13.0,4565000
+7.5,29,Master's,Software Engineer,Medium,SaaS,Delhi NCR,Hybrid,11.0,3040000
+0.6,24,Bachelor's,Data Scientist,Medium,Consulting,Kolkata,Remote,6.0,485000
+2.9,28,Diploma,ML Engineer,Medium,Healthcare,Bangalore,Hybrid,6.0,2310000
+3.4,34,Master's,ML Engineer,Startup,Product,Ahmedabad,Remote,6.0,2420000
+11.2,35,Master's,Backend Engineer,Medium,FinTech,Mumbai,Remote,9.0,4405000
+5.0,34,Bachelor's,Full Stack Engineer,Enterprise,Banking,Delhi NCR,Hybrid,4.0,2685000
+1.2,26,Bachelor's,Data Scientist,Large,Healthcare,Kolkata,Hybrid,4.0,590000
+5.4,33,Master's,Backend Engineer,Large,Product,Hyderabad,Hybrid,7.0,2230000
+6.2,32,Master's,ML Engineer,Medium,SaaS,Delhi NCR,On-site,6.0,4160000
+3.8,33,Bachelor's,Data Engineer,Medium,Product,Mumbai,Remote,6.0,2080000
+2.5,27,Bachelor's,Software Engineer,Startup,Healthcare,Delhi NCR,On-site,5.0,2060000
+19.6,41,Bachelor's,Software Engineer,Medium,IT Services,Kolkata,Hybrid,14.0,3215000
+9.8,31,Master's,Backend Engineer,Medium,E-commerce,Delhi NCR,Remote,10.0,3470000
+10.4,35,Bachelor's,DevOps Engineer,Small,SaaS,Bangalore,On-site,9.0,3880000
+5.0,27,Diploma,Data Engineer,Startup,Healthcare,Bangalore,Remote,4.0,1845000
+3.3,31,Bachelor's,Frontend Engineer,Large,SaaS,Ahmedabad,Hybrid,9.0,2885000
+3.9,29,Bachelor's,Data Engineer,Medium,Healthcare,Ahmedabad,Hybrid,5.0,1930000
+1.8,37,Bachelor's,ML Engineer,Medium,Banking,Ahmedabad,Remote,5.0,2245000
+14.9,35,Master's,Software Engineer,Small,Consulting,Bangalore,On-site,10.0,3505000
+5.1,32,Master's,Software Engineer,Medium,Banking,Hyderabad,Remote,5.0,2800000
+12.8,35,Master's,Software Engineer,Medium,Consulting,Delhi NCR,On-site,13.0,4170000
+4.1,29,Diploma,ML Engineer,Medium,IT Services,Delhi NCR,Remote,9.0,2270000
+7.5,34,Bachelor's,Backend Engineer,Medium,Consulting,Bangalore,Remote,8.0,3670000
+6.4,25,Master's,ML Engineer,,Consulting,Mumbai,Hybrid,7.0,2485000
+1.7,29,Bachelor's,Frontend Engineer,Enterprise,SaaS,Bangalore,On-site,6.0,2710000
+16.1,49,Bachelor's,Backend Engineer,Startup,Consulting,Pune,Remote,11.0,2390000
+4.2,29,Bachelor's,DevOps Engineer,Medium,FinTech,Bangalore,On-site,6.0,2410000
+2.2,30,Bachelor's,DevOps Engineer,Small,Banking,Bangalore,Remote,6.0,2375000
+8.7,39,Master's,Data Scientist,Medium,Product,Bangalore,Hybrid,7.0,3615000
+5.6,32,Master's,ML Engineer,Small,Product,Kolkata,Hybrid,7.0,2265000
+7.1,32,Master's,Frontend Engineer,Enterprise,E-commerce,Delhi NCR,Remote,8.0,3420000
+6.0,25,Master's,Frontend Engineer,Medium,Consulting,Kolkata,On-site,8.0,2030000
+0.7,29,Master's,Data Scientist,Large,Consulting,Pune,Hybrid,3.0,1655000
+2.8,29,Bachelor's,ML Engineer,Small,Product,Pune,Hybrid,7.0,2180000
+2.7,26,Bachelor's,DevOps Engineer,Startup,FinTech,Hyderabad,Hybrid,3.0,2010000
+10.3,37,Bachelor's,Frontend Engineer,Medium,Consulting,Mumbai,Hybrid,7.0,2725000
+5.7,30,Master's,Software Engineer,Medium,Product,Hyderabad,Hybrid,6.0,2640000
+7.9,33,Diploma,Backend Engineer,Medium,Healthcare,Delhi NCR,On-site,5.0,2260000
+4.4,33,Bachelor's,Full Stack Engineer,Enterprise,Healthcare,Chennai,Hybrid,8.0,3615000
+8.1,30,Master's,Software Engineer,Large,Product,Chennai,Hybrid,6.0,2395000
+5.0,35,Master's,Full Stack Engineer,Enterprise,Consulting,Bangalore,Hybrid,5.0,2580000
+4.7,26,PhD,Software Engineer,,SaaS,Pune,Hybrid,9.0,2360000
+6.4,31,Master's,Backend Engineer,Large,E-commerce,Bangalore,Hybrid,6.0,4205000
+6.0,39,,Backend Engineer,Medium,FinTech,Bangalore,Hybrid,6.0,2745000
+23.6,54,Master's,Software Engineer,Large,FinTech,Delhi NCR,Hybrid,13.0,5450000
+2.8,30,PhD,Full Stack Engineer,Enterprise,Product,Mumbai,Hybrid,7.0,3075000
+1.5,25,Bachelor's,Backend Engineer,Large,SaaS,Delhi NCR,On-site,6.0,2325000
+7.0,32,Bootcamp,Full Stack Engineer,Enterprise,IT Services,Bangalore,On-site,9.0,3455000
+3.1,30,Bachelor's,Data Scientist,Large,IT Services,Ahmedabad,On-site,6.0,2310000
+0.6,27,PhD,Full Stack Engineer,Startup,Consulting,Ahmedabad,Hybrid,4.0,915000
+2.3,28,Bachelor's,Full Stack Engineer,Large,Consulting,Pune,Hybrid,4.0,1760000
+20.4,47,Bachelor's,Backend Engineer,Medium,Product,Chennai,Remote,12.0,3545000
+2.7,28,Bachelor's,Software Engineer,Enterprise,Consulting,Bangalore,Hybrid,8.0,2325000
+1.0,22,Bachelor's,DevOps Engineer,Large,Consulting,Delhi NCR,Remote,6.0,1495000
+19.6,44,Bachelor's,Backend Engineer,Startup,Healthcare,Chennai,Remote,11.0,3750000
+2.2,32,Bachelor's,Full Stack Engineer,Startup,Product,Chennai,On-site,5.0,720000
+25.0,47,Bachelor's,Backend Engineer,Startup,,Chennai,On-site,15.0,4165000
+4.2,30,Bachelor's,Data Scientist,Medium,Product,Pune,Hybrid,4.0,1530000
+16.1,40,Master's,Software Engineer,Startup,Product,Chennai,Remote,12.0,3860000
+4.7,32,Bootcamp,DevOps Engineer,Large,SaaS,Delhi NCR,Hybrid,5.0,2230000
+7.6,33,Master's,Full Stack Engineer,Medium,Banking,Bangalore,Hybrid,6.0,2880000
+5.1,37,Bachelor's,Software Engineer,Large,Consulting,Bangalore,On-site,3.0,2810000
+4.7,33,Bachelor's,DevOps Engineer,Small,Healthcare,Delhi NCR,On-site,3.0,2335000
+6.6,29,Bootcamp,Full Stack Engineer,Medium,Consulting,Mumbai,Hybrid,,2920000
+7.8,37,Bachelor's,Software Engineer,Startup,Product,Pune,Remote,7.0,3205000
+6.3,30,Bachelor's,Software Engineer,Enterprise,FinTech,Kolkata,Remote,5.0,2505000
+5.8,30,Bootcamp,DevOps Engineer,Small,Consulting,Mumbai,Remote,8.0,3075000
+3.1,31,Diploma,Frontend Engineer,Startup,Healthcare,Pune,Hybrid,5.0,620000
+5.2,30,Bachelor's,Software Engineer,Small,Product,Pune,Remote,7.0,2540000
+14.8,44,Master's,Data Engineer,Large,Healthcare,Mumbai,Remote,10.0,6105000
+3.0,27,Bachelor's,Backend Engineer,Startup,Banking,Delhi NCR,Remote,4.0,1520000
+6.7,31,Master's,Full Stack Engineer,Large,Product,Mumbai,Remote,7.0,2770000
+12.0,36,Bachelor's,Full Stack Engineer,Large,,Pune,Hybrid,7.0,3970000
+7.8,32,Bachelor's,Data Engineer,Large,FinTech,Delhi NCR,Remote,9.0,4045000
+10.3,41,Master's,Backend Engineer,Small,SaaS,Delhi NCR,On-site,7.0,3505000
+2.2,31,Bachelor's,Data Scientist,Startup,Healthcare,Chennai,Remote,7.0,1675000
+6.8,39,Master's,Backend Engineer,Medium,Banking,Bangalore,Remote,6.0,3495000
+4.5,39,Bachelor's,Software Engineer,Small,FinTech,Delhi NCR,Remote,8.0,2685000
+4.6,27,Bootcamp,Frontend Engineer,Large,Consulting,Pune,Hybrid,4.0,2065000
+14.1,41,PhD,Software Engineer,Medium,E-commerce,Bangalore,Remote,9.0,4350000
+4.7,27,Master's,Backend Engineer,Medium,Product,Delhi NCR,Hybrid,7.0,3080000
+6.9,31,Master's,Software Engineer,Startup,Banking,Delhi NCR,Remote,9.0,1280000
+1.0,25,Bachelor's,Data Scientist,Medium,Product,Pune,On-site,8.0,1750000
+16.1,39,Master's,Data Scientist,Small,Consulting,Chennai,Remote,11.0,3135000
+9.9,33,Bachelor's,Frontend Engineer,Large,E-commerce,Hyderabad,Hybrid,12.0,3430000
+5.4,31,Bootcamp,Data Engineer,Startup,E-commerce,Bangalore,On-site,6.0,3160000
+4.3,27,PhD,Software Engineer,Enterprise,Healthcare,Hyderabad,Remote,8.0,1860000
+8.3,38,Bootcamp,Full Stack Engineer,Large,FinTech,Pune,Remote,6.0,3320000
+11.9,35,Bootcamp,Full Stack Engineer,Small,IT Services,Delhi NCR,On-site,10.0,3230000
+16.2,53,Diploma,ML Engineer,Startup,SaaS,Chennai,Remote,7.0,2970000
+9.7,35,Bachelor's,Frontend Engineer,Small,SaaS,Delhi NCR,Remote,6.0,2790000
+5.9,33,Bootcamp,ML Engineer,Startup,Healthcare,Bangalore,Hybrid,8.0,2885000
+10.7,33,Master's,Software Engineer,Small,Healthcare,Hyderabad,Remote,6.0,1675000
+9.5,42,Bachelor's,Backend Engineer,Enterprise,Healthcare,Bangalore,On-site,9.0,3155000
+5.9,36,Master's,Software Engineer,Large,FinTech,Delhi NCR,Hybrid,8.0,3735000
+9.3,37,Bachelor's,Full Stack Engineer,Small,Consulting,Bangalore,Hybrid,7.0,3310000
+9.2,31,Bachelor's,Full Stack Engineer,Medium,Healthcare,Pune,Remote,6.0,2970000
+5.3,33,Bachelor's,Data Engineer,Small,Product,Chennai,Hybrid,5.0,2675000
+3.7,26,Bachelor's,Frontend Engineer,Enterprise,Product,Delhi NCR,Hybrid,4.0,2500000
+8.6,40,Master's,Backend Engineer,Startup,SaaS,Hyderabad,Remote,8.0,3385000
+2.4,32,Bootcamp,Full Stack Engineer,Large,Product,Hyderabad,On-site,5.0,1840000
+1.9,29,Master's,Data Scientist,Large,E-commerce,Mumbai,Hybrid,4.0,2535000
+7.0,25,Master's,Software Engineer,Startup,Healthcare,Mumbai,On-site,10.0,2300000
+8.5,32,Bachelor's,Frontend Engineer,Small,Product,Bangalore,Remote,6.0,3525000
+6.9,36,Bachelor's,ML Engineer,Medium,SaaS,Chennai,Remote,10.0,3915000
+7.5,38,Bachelor's,ML Engineer,Enterprise,Product,Pune,Hybrid,5.0,4015000
+8.4,39,PhD,Software Engineer,Medium,SaaS,Pune,On-site,8.0,3025000
+14.1,35,Bachelor's,Frontend Engineer,Large,Banking,Bangalore,Hybrid,13.0,3760000
+9.8,37,Master's,Data Scientist,Large,Consulting,Hyderabad,Remote,11.0,4070000
+9.6,40,Master's,Software Engineer,Large,Product,Hyderabad,On-site,7.0,3560000
+6.6,27,Master's,Software Engineer,Medium,Consulting,Hyderabad,Remote,8.0,2625000
+6.8,33,Bootcamp,ML Engineer,Medium,FinTech,Mumbai,Hybrid,8.0,3175000
+5.0,32,Bachelor's,Full Stack Engineer,Large,Consulting,Pune,Hybrid,5.0,2350000
+7.3,33,Bootcamp,ML Engineer,Small,,Chennai,Remote,9.0,2025000
+2.3,22,Master's,DevOps Engineer,Enterprise,Consulting,Ahmedabad,Remote,9.0,2500000
+14.1,39,PhD,DevOps Engineer,Startup,SaaS,Bangalore,Remote,11.0,5100000
+2.9,28,Master's,ML Engineer,Small,Product,Bangalore,On-site,6.0,3385000
+9.8,36,PhD,Data Engineer,Large,IT Services,Delhi NCR,Hybrid,10.0,3920000
+13.0,38,Diploma,DevOps Engineer,Small,Consulting,Ahmedabad,Hybrid,7.0,2225000
+9.8,35,Bachelor's,Backend Engineer,Startup,FinTech,Chennai,On-site,9.0,2015000
+21.6,48,PhD,Software Engineer,Small,E-commerce,Bangalore,Hybrid,12.0,5780000
+0.7,29,Master's,Software Engineer,Medium,Product,Hyderabad,Hybrid,3.0,1245000
+3.9,29,Bachelor's,Full Stack Engineer,Large,SaaS,Bangalore,Hybrid,10.0,2925000
+12.9,38,Bootcamp,Data Engineer,Startup,Consulting,Chennai,Hybrid,9.0,3550000
+1.9,29,Bachelor's,Full Stack Engineer,Startup,E-commerce,Mumbai,Hybrid,3.0,1945000
+2.9,23,Master's,Full Stack Engineer,Medium,E-commerce,Pune,,8.0,3230000
+8.0,36,Bachelor's,Software Engineer,Enterprise,Healthcare,Mumbai,On-site,6.0,2695000
+5.8,32,Bachelor's,Data Engineer,Small,Product,Hyderabad,Hybrid,6.0,2040000
+7.7,34,PhD,Backend Engineer,Enterprise,Product,Mumbai,Hybrid,10.0,4440000
+6.2,36,Bachelor's,Data Engineer,Enterprise,Product,Bangalore,On-site,7.0,2780000
+6.6,26,Bachelor's,Software Engineer,Small,Consulting,Mumbai,Remote,4.0,2115000
+3.2,23,Bachelor's,Data Scientist,Large,Product,Delhi NCR,On-site,7.0,2470000
+6.4,34,Master's,DevOps Engineer,Large,IT Services,Delhi NCR,Remote,6.0,3355000
+4.1,31,PhD,Data Engineer,Medium,E-commerce,Hyderabad,Hybrid,9.0,3050000
+4.6,32,Bootcamp,Frontend Engineer,Medium,Healthcare,Chennai,On-site,5.0,1900000
+9.7,35,Bachelor's,Data Scientist,Large,Consulting,Delhi NCR,Hybrid,10.0,3135000
+1.8,31,Master's,Data Scientist,Large,Consulting,Bangalore,Remote,8.0,3005000
+0.4,30,Bachelor's,Full Stack Engineer,Large,E-commerce,Bangalore,On-site,2.0,3660000
+9.3,37,Master's,Backend Engineer,Enterprise,Consulting,Mumbai,Hybrid,8.0,3835000
+6.5,32,Bachelor's,Backend Engineer,Medium,Consulting,Hyderabad,Hybrid,8.0,2435000
+13.0,32,Bachelor's,Backend Engineer,Large,FinTech,Bangalore,Hybrid,8.0,3755000
+3.0,32,Bachelor's,ML Engineer,,E-commerce,Bangalore,Hybrid,6.0,2730000
+5.2,36,Master's,Backend Engineer,Small,IT Services,Bangalore,Hybrid,6.0,2315000
+6.0,35,Master's,Backend Engineer,Startup,Consulting,Pune,Remote,6.0,1940000
+3.5,27,Bachelor's,Data Engineer,Medium,E-commerce,Mumbai,Hybrid,6.0,2405000
+2.7,32,PhD,Full Stack Engineer,Enterprise,Product,Bangalore,On-site,5.0,3710000
+9.6,39,Master's,Full Stack Engineer,Small,Consulting,Delhi NCR,Remote,9.0,3565000
+1.6,34,Bachelor's,Frontend Engineer,Large,Banking,Hyderabad,Hybrid,4.0,1740000
+2.3,26,PhD,Backend Engineer,Startup,Product,Hyderabad,Hybrid,4.0,1475000
+5.1,31,PhD,DevOps Engineer,Medium,E-commerce,Bangalore,On-site,6.0,3690000
+10.3,39,Bachelor's,Data Engineer,Large,FinTech,Delhi NCR,Hybrid,9.0,3910000
+3.7,30,Master's,Frontend Engineer,Startup,Product,Ahmedabad,On-site,5.0,880000
+3.3,26,Bachelor's,DevOps Engineer,Enterprise,IT Services,Pune,Remote,6.0,2525000
+4.9,33,Master's,DevOps Engineer,Startup,FinTech,Bangalore,Hybrid,3.0,3365000
+7.2,36,,DevOps Engineer,Enterprise,SaaS,Hyderabad,On-site,6.0,2170000
+4.3,31,Master's,DevOps Engineer,Small,FinTech,Bangalore,On-site,5.0,2535000
+11.2,38,Bachelor's,Software Engineer,Enterprise,IT Services,Chennai,Hybrid,7.0,3005000
+11.5,37,Master's,Backend Engineer,Large,Consulting,Bangalore,Hybrid,12.0,4225000
+5.1,37,Bootcamp,Frontend Engineer,Startup,FinTech,Ahmedabad,Hybrid,6.0,1755000
+18.0,41,Bachelor's,Software Engineer,Startup,Banking,Mumbai,Remote,12.0,3710000
+5.9,30,Bootcamp,Full Stack Engineer,Startup,Consulting,Pune,On-site,6.0,2055000
+11.3,38,Diploma,Frontend Engineer,Medium,FinTech,Chennai,On-site,9.0,2985000
+7.1,37,Bootcamp,Software Engineer,Large,IT Services,Bangalore,Hybrid,5.0,2850000
+7.0,28,Bachelor's,Data Engineer,Medium,E-commerce,Delhi NCR,Remote,7.0,2445000
+1.3,23,PhD,DevOps Engineer,Medium,Banking,Bangalore,Hybrid,3.0,1845000
+2.2,22,Bachelor's,DevOps Engineer,Medium,,Chennai,Remote,4.0,2085000
+4.5,31,Bachelor's,ML Engineer,Medium,SaaS,Pune,Hybrid,2.0,2685000
+11.5,34,Bootcamp,Full Stack Engineer,Large,SaaS,Bangalore,Hybrid,7.0,4270000
+7.1,32,Master's,ML Engineer,Medium,E-commerce,Chennai,Remote,10.0,3040000
+4.5,33,Master's,Frontend Engineer,Large,Consulting,Bangalore,Hybrid,8.0,2205000
+8.5,33,Bachelor's,Software Engineer,Enterprise,Product,Bangalore,On-site,10.0,6500000
+11.2,39,PhD,Frontend Engineer,Medium,Healthcare,Chennai,Remote,12.0,2745000
+5.6,31,Master's,DevOps Engineer,,SaaS,Pune,Hybrid,8.0,3245000
+6.6,35,Bachelor's,Frontend Engineer,Startup,FinTech,Chennai,Hybrid,6.0,2985000
+6.0,34,Bootcamp,Backend Engineer,Medium,Product,Mumbai,Remote,5.0,3120000
+5.4,29,Bachelor's,Data Engineer,Small,Consulting,Mumbai,Hybrid,9.0,2065000
+3.0,29,Bachelor's,DevOps Engineer,Enterprise,E-commerce,Hyderabad,Hybrid,5.0,2110000
+2.8,33,Master's,Data Scientist,Large,SaaS,Bangalore,Remote,10.0,3060000
+8.5,36,Diploma,Full Stack Engineer,Medium,Product,Ahmedabad,Remote,7.0,2095000
+11.3,33,Bachelor's,DevOps Engineer,Large,Healthcare,Bangalore,On-site,13.0,3465000
+4.5,33,Bachelor's,Full Stack Engineer,Small,Banking,Pune,Hybrid,6.0,2405000
+4.4,27,Bachelor's,Full Stack Engineer,Large,IT Services,Hyderabad,Hybrid,9.0,2485000
+0.9,32,Bootcamp,Full Stack Engineer,Startup,Product,Hyderabad,Hybrid,8.0,970000
+0.8,31,Bachelor's,DevOps Engineer,Large,IT Services,Mumbai,On-site,2.0,3030000
+13.3,41,Master's,Frontend Engineer,Enterprise,Healthcare,Chennai,Hybrid,9.0,3910000
+3.1,30,Diploma,Software Engineer,Large,Banking,Delhi NCR,On-site,,2665000
+22.5,48,Bachelor's,Backend Engineer,Enterprise,Product,Chennai,Hybrid,12.0,5080000
+3.6,32,Master's,Data Engineer,Medium,E-commerce,Hyderabad,Hybrid,7.0,2930000
+1.3,27,Master's,Backend Engineer,Large,Healthcare,Pune,Hybrid,4.0,2090000
+6.0,33,PhD,Full Stack Engineer,Medium,Consulting,Bangalore,Hybrid,7.0,3325000
+9.5,39,Bachelor's,Software Engineer,Large,FinTech,Delhi NCR,Hybrid,9.0,3030000
+8.8,33,Bachelor's,ML Engineer,Startup,E-commerce,Hyderabad,Remote,4.0,2925000
+10.1,34,Bachelor's,Backend Engineer,Small,E-commerce,Mumbai,Hybrid,11.0,3330000
+2.5,25,Master's,Backend Engineer,Medium,Product,Bangalore,Hybrid,4.0,2320000
+13.1,36,Master's,Software Engineer,Startup,,Chennai,Remote,11.0,3895000
+13.5,34,Bachelor's,Software Engineer,Large,Product,Chennai,Remote,11.0,4040000
+13.9,43,Bachelor's,Data Engineer,Large,IT Services,Chennai,Hybrid,13.0,3830000
+6.7,40,Bootcamp,Backend Engineer,Enterprise,IT Services,Bangalore,Hybrid,7.0,2840000
+4.2,36,Bachelor's,Software Engineer,Startup,Consulting,Ahmedabad,On-site,2.0,830000
+4.0,25,Bachelor's,Software Engineer,Enterprise,Product,Bangalore,Hybrid,6.0,3265000
+1.3,30,Master's,Backend Engineer,Startup,Product,Hyderabad,On-site,5.0,1800000
+3.7,35,Bachelor's,Software Engineer,Medium,FinTech,Bangalore,On-site,4.0,2040000
+0.4,25,Bachelor's,DevOps Engineer,Large,SaaS,Hyderabad,Remote,4.0,1940000
+1.1,28,Bachelor's,Data Engineer,Startup,E-commerce,Mumbai,On-site,4.0,825000
+6.7,26,Bachelor's,Data Scientist,Startup,Product,Bangalore,Remote,4.0,2835000
+4.6,32,Master's,Frontend Engineer,Startup,Product,Pune,Hybrid,7.0,2005000
+6.5,29,Master's,Software Engineer,Medium,Consulting,Mumbai,On-site,6.0,2220000
+9.0,36,Master's,Data Scientist,Large,SaaS,Chennai,Hybrid,7.0,4260000
+7.3,28,Bachelor's,Full Stack Engineer,Startup,Healthcare,Delhi NCR,Hybrid,6.0,1860000
+6.9,35,PhD,Backend Engineer,Startup,E-commerce,Mumbai,Hybrid,10.0,3445000
+5.3,35,Bachelor's,Full Stack Engineer,Medium,Consulting,Bangalore,Remote,6.0,3430000
+3.0,27,Master's,Data Scientist,Small,IT Services,Chennai,Remote,6.0,2275000
+1.9,24,Bachelor's,ML Engineer,Large,Consulting,Bangalore,Remote,4.0,2330000
+3.7,23,Master's,Backend Engineer,Enterprise,SaaS,Hyderabad,Remote,7.0,2420000
+5.3,31,Bachelor's,Backend Engineer,Large,SaaS,Bangalore,Hybrid,9.0,2580000
+5.8,30,Bachelor's,Full Stack Engineer,Enterprise,E-commerce,Delhi NCR,Hybrid,8.0,2800000
+10.2,31,Master's,Software Engineer,Medium,SaaS,Hyderabad,Hybrid,10.0,3140000
+5.0,33,Bachelor's,Full Stack Engineer,Large,Consulting,Mumbai,Hybrid,7.0,2155000
+8.2,33,Bachelor's,Full Stack Engineer,Small,Healthcare,Hyderabad,Remote,5.0,2385000
+1.5,24,Master's,Backend Engineer,Startup,Product,Pune,Remote,3.0,1625000
+6.7,31,PhD,ML Engineer,Large,FinTech,Pune,On-site,7.0,3935000
+6.4,37,Bachelor's,Backend Engineer,Startup,Product,Bangalore,On-site,5.0,2055000
+13.1,42,Bootcamp,Data Scientist,Enterprise,Product,Pune,Hybrid,8.0,3630000
+4.6,31,PhD,Data Engineer,Large,Product,Mumbai,Remote,2.0,3035000
+4.5,33,Bootcamp,Backend Engineer,Enterprise,Consulting,Mumbai,On-site,3.0,2220000
+9.1,32,Master's,Full Stack Engineer,Small,E-commerce,Bangalore,On-site,8.0,4095000
+2.0,29,Master's,Frontend Engineer,Medium,FinTech,Delhi NCR,Hybrid,5.0,2340000
+6.6,34,Master's,Backend Engineer,Large,Consulting,Hyderabad,Remote,5.0,2010000
+1.9,27,Master's,DevOps Engineer,Small,IT Services,Bangalore,Remote,5.0,2155000
+16.9,45,Bootcamp,Backend Engineer,Medium,IT Services,Bangalore,Hybrid,11.0,4180000
+4.0,28,Bachelor's,Full Stack Engineer,Large,Product,Pune,On-site,8.0,2320000
+1.8,30,Bachelor's,Software Engineer,Enterprise,FinTech,Hyderabad,Hybrid,4.0,1740000
+3.7,32,Bachelor's,Full Stack Engineer,Large,Healthcare,Delhi NCR,Hybrid,7.0,3110000
+6.7,23,Bootcamp,Data Engineer,Startup,Banking,Bangalore,Hybrid,7.0,2280000
+8.0,39,Bachelor's,Full Stack Engineer,Medium,FinTech,Delhi NCR,On-site,5.0,3395000
+12.6,28,Master's,Backend Engineer,Medium,Banking,Hyderabad,Hybrid,9.0,3840000
+3.4,28,PhD,Data Engineer,Startup,Product,Mumbai,On-site,3.0,2640000
+9.3,39,Diploma,Data Scientist,Medium,Consulting,Chennai,Hybrid,8.0,3445000
+1.1,26,Bachelor's,Data Engineer,Small,Banking,Hyderabad,Hybrid,3.0,1845000
+2.3,24,PhD,Software Engineer,Startup,Healthcare,Bangalore,Hybrid,6.0,2930000
+1.6,24,Bootcamp,Data Scientist,Medium,SaaS,Mumbai,Hybrid,2.0,2540000
+2.9,33,Bachelor's,Backend Engineer,Startup,Product,Ahmedabad,On-site,5.0,1265000
+9.1,29,Master's,ML Engineer,Medium,Product,Ahmedabad,Hybrid,9.0,3490000
+3.4,34,Bachelor's,ML Engineer,Startup,Product,Bangalore,Hybrid,7.0,1990000
+4.0,30,Master's,Data Engineer,Large,Product,Delhi NCR,Hybrid,4.0,2295000
+6.8,29,Master's,Data Scientist,Small,Product,Hyderabad,Hybrid,7.0,2900000
+7.8,32,Bachelor's,DevOps Engineer,Enterprise,E-commerce,Bangalore,Hybrid,8.0,3795000
+4.1,27,Bachelor's,Software Engineer,Startup,E-commerce,Delhi NCR,Hybrid,9.0,1280000
+2.3,32,Bachelor's,Data Engineer,Medium,Healthcare,Pune,Hybrid,2.0,1900000
+15.1,44,Bachelor's,Data Engineer,Small,FinTech,Mumbai,Hybrid,9.0,3870000
+4.1,25,Master's,ML Engineer,Small,Product,Chennai,Hybrid,11.0,3265000
+4.4,29,Bachelor's,DevOps Engineer,Medium,Healthcare,Hyderabad,Remote,5.0,2100000
+4.9,28,Bachelor's,Full Stack Engineer,Large,Product,Delhi NCR,Hybrid,2.0,2025000
+8.3,39,Master's,Data Engineer,Enterprise,SaaS,Hyderabad,Hybrid,7.0,3710000
+1.4,23,Master's,ML Engineer,Small,Product,Bangalore,Hybrid,2.0,1905000
+18.9,51,Master's,Backend Engineer,Startup,E-commerce,Hyderabad,Hybrid,13.0,4815000
+4.3,31,Bootcamp,Data Engineer,Large,SaaS,Ahmedabad,Hybrid,8.0,2490000
+8.5,31,Bachelor's,Data Scientist,Medium,E-commerce,Pune,On-site,6.0,2820000
+1.8,26,PhD,Data Engineer,Small,Healthcare,Bangalore,Hybrid,4.0,2465000
+6.3,30,Bachelor's,ML Engineer,Large,Banking,Delhi NCR,Hybrid,9.0,2890000
+17.1,39,Master's,Data Engineer,Medium,Product,Ahmedabad,,8.0,3485000
+15.6,42,Diploma,Software Engineer,Large,Healthcare,Kolkata,Hybrid,8.0,3545000
+8.4,31,PhD,Software Engineer,Medium,SaaS,Mumbai,Hybrid,,2980000
+2.7,22,Master's,Full Stack Engineer,Medium,IT Services,Hyderabad,Hybrid,4.0,1215000
+12.2,37,Master's,Full Stack Engineer,Small,FinTech,Mumbai,On-site,9.0,4280000
+1.1,21,Bachelor's,Full Stack Engineer,Large,Consulting,Chennai,Remote,2.0,1165000
+2.7,27,Master's,Full Stack Engineer,Startup,Banking,Chennai,Hybrid,6.0,1275000
+5.3,29,Master's,Backend Engineer,Large,E-commerce,Chennai,Remote,6.0,2485000
+1.2,25,Diploma,Data Scientist,Large,Consulting,Pune,Hybrid,6.0,1165000
+3.7,37,Master's,Software Engineer,Large,Product,Bangalore,Hybrid,6.0,3570000
+9.5,36,Bachelor's,Backend Engineer,Startup,Product,Mumbai,Hybrid,9.0,3560000
+3.2,31,Master's,Data Scientist,Small,FinTech,Bangalore,Hybrid,3.0,2535000
+9.8,30,Bachelor's,Full Stack Engineer,Medium,Product,Bangalore,On-site,9.0,3670000
+22.1,46,Bachelor's,Software Engineer,Medium,Product,Pune,On-site,13.0,3700000
+7.3,35,Bachelor's,Software Engineer,Enterprise,Product,Mumbai,Hybrid,7.0,2925000
+9.7,33,Master's,Data Scientist,Medium,IT Services,Chennai,On-site,10.0,3020000
+12.5,42,Bachelor's,Software Engineer,Enterprise,Product,Delhi NCR,Hybrid,8.0,4055000
+4.0,26,Bachelor's,Data Scientist,Startup,Product,Chennai,On-site,9.0,2015000
+9.5,35,Bachelor's,Frontend Engineer,Medium,FinTech,Delhi NCR,Remote,11.0,3585000
+3.9,28,Bootcamp,ML Engineer,Startup,Consulting,Delhi NCR,Hybrid,7.0,2050000
+7.0,34,Master's,Frontend Engineer,Large,IT Services,Bangalore,Hybrid,5.0,2720000
+10.5,35,Bachelor's,Full Stack Engineer,Startup,IT Services,Mumbai,Remote,4.0,2575000
+2.8,28,Bachelor's,Frontend Engineer,Small,FinTech,Bangalore,Hybrid,7.0,2120000
+0.5,26,Master's,DevOps Engineer,Large,FinTech,Bangalore,Remote,4.0,2785000
+2.6,27,Bachelor's,ML Engineer,Medium,FinTech,Bangalore,Hybrid,4.0,3005000
+11.5,40,Master's,Software Engineer,Startup,Product,Chennai,Remote,12.0,3390000
+2.3,30,Bachelor's,ML Engineer,Startup,Consulting,Delhi NCR,Remote,3.0,1210000
+11.1,37,Bootcamp,Full Stack Engineer,Medium,Product,Ahmedabad,On-site,8.0,2525000
+2.6,28,Bachelor's,Frontend Engineer,Small,Product,Ahmedabad,Hybrid,6.0,1670000
+4.7,34,Master's,Data Scientist,Small,E-commerce,Kolkata,On-site,4.0,2750000
+5.5,31,Bachelor's,Backend Engineer,Large,Product,Bangalore,Hybrid,6.0,3085000
+2.3,28,Diploma,Data Engineer,Small,Product,Chennai,Remote,7.0,1590000
+4.8,32,Diploma,DevOps Engineer,Medium,E-commerce,Chennai,Hybrid,7.0,2375000
+1.3,34,Master's,Frontend Engineer,Medium,FinTech,Chennai,Hybrid,7.0,1480000
+4.3,26,Bachelor's,Full Stack Engineer,Small,Product,Bangalore,Remote,8.0,3130000
+5.2,34,Bachelor's,DevOps Engineer,Startup,Product,Bangalore,On-site,6.0,2640000
+0.5,21,PhD,Frontend Engineer,Small,Product,Kolkata,Hybrid,2.0,970000
+2.6,30,Master's,Software Engineer,Startup,Consulting,Bangalore,Hybrid,3.0,1595000
+6.8,39,Bachelor's,Software Engineer,Small,SaaS,Hyderabad,Hybrid,9.0,2395000
+2.1,30,Bachelor's,Full Stack Engineer,Enterprise,IT Services,Pune,Hybrid,2.0,2260000
+7.6,35,Bachelor's,Frontend Engineer,Large,FinTech,Bangalore,Remote,7.0,3380000
+8.2,33,PhD,ML Engineer,Medium,FinTech,Bangalore,On-site,8.0,4190000
+6.8,33,Master's,Frontend Engineer,Medium,Banking,Ahmedabad,Hybrid,10.0,2895000
+9.4,35,Master's,Software Engineer,Medium,Healthcare,Chennai,Remote,7.0,2565000
+1.2,25,Master's,Data Engineer,Large,Product,Kolkata,Remote,3.0,2025000
+10.8,36,Bachelor's,Software Engineer,Small,Product,Hyderabad,Hybrid,9.0,3195000
+2.4,30,,Data Engineer,Small,FinTech,Bangalore,On-site,6.0,1715000
+6.0,30,Bachelor's,Backend Engineer,Small,E-commerce,Pune,On-site,6.0,2385000
+16.7,40,Master's,Data Scientist,Startup,Product,Pune,Hybrid,14.0,4150000
+4.2,26,Bachelor's,Software Engineer,Small,Consulting,Bangalore,On-site,4.0,1875000
+5.6,33,Bachelor's,Data Engineer,Enterprise,Consulting,Delhi NCR,Hybrid,7.0,2760000
+2.4,31,Bachelor's,Software Engineer,Enterprise,,Ahmedabad,Hybrid,6.0,1780000
+16.6,44,Bachelor's,Software Engineer,Startup,FinTech,Pune,Hybrid,11.0,4485000
+2.6,32,Master's,DevOps Engineer,Medium,Healthcare,Hyderabad,Remote,7.0,1685000
+8.7,36,Bachelor's,ML Engineer,Medium,E-commerce,Pune,Remote,8.0,3160000
+12.4,40,Bachelor's,ML Engineer,Medium,Product,Bangalore,Hybrid,11.0,4540000
+9.2,37,Master's,Data Scientist,Medium,Product,Hyderabad,Remote,9.0,3715000
+7.1,33,Bachelor's,Full Stack Engineer,Startup,SaaS,Pune,On-site,8.0,2720000
+5.9,31,Bachelor's,Data Scientist,Large,FinTech,Pune,On-site,5.0,4215000
+1.8,36,Bachelor's,Software Engineer,Enterprise,Product,Mumbai,Hybrid,4.0,2525000
+16.1,41,PhD,Data Scientist,Large,Consulting,Chennai,Hybrid,14.0,4845000
+6.7,31,Bachelor's,Software Engineer,Large,SaaS,Bangalore,Hybrid,8.0,3080000
+5.6,34,Master's,Data Scientist,Medium,Banking,Bangalore,Remote,4.0,2655000
+2.2,30,Bootcamp,Software Engineer,Small,SaaS,Bangalore,Hybrid,5.0,1820000
+5.9,27,Master's,Software Engineer,Startup,Healthcare,Bangalore,Remote,2.0,2685000
+5.4,36,Bachelor's,ML Engineer,Medium,FinTech,Mumbai,Hybrid,5.0,3410000
+16.7,43,,Full Stack Engineer,Startup,FinTech,Chennai,Remote,13.0,4420000
+5.6,28,Bachelor's,Software Engineer,,Product,Chennai,Remote,6.0,2430000
+5.8,36,Bachelor's,Software Engineer,Medium,Healthcare,Mumbai,Remote,7.0,2340000
+2.2,31,Master's,Full Stack Engineer,Medium,E-commerce,Pune,On-site,2.0,1720000
+3.1,25,Bachelor's,Full Stack Engineer,Small,,Bangalore,Remote,5.0,2565000
+8.0,41,Bachelor's,DevOps Engineer,Enterprise,SaaS,Pune,Hybrid,8.0,3855000
+1.0,30,Bachelor's,Data Scientist,Small,FinTech,Hyderabad,Hybrid,,1480000
+10.8,37,Bachelor's,ML Engineer,Startup,Product,Chennai,Hybrid,11.0,3735000
+10.9,43,Bachelor's,Software Engineer,Startup,Consulting,Pune,Hybrid,8.0,2270000
+2.8,30,Master's,Software Engineer,Large,SaaS,Bangalore,Remote,5.0,2935000
+7.1,34,Bootcamp,ML Engineer,Enterprise,IT Services,Hyderabad,Hybrid,5.0,2810000
+12.7,37,Bachelor's,Frontend Engineer,Small,E-commerce,Bangalore,Hybrid,9.0,4205000
+5.1,34,Master's,ML Engineer,Enterprise,IT Services,Kolkata,Hybrid,4.0,2385000
+4.4,33,Bachelor's,Frontend Engineer,Small,SaaS,Bangalore,Hybrid,2.0,2340000
+4.8,31,Bachelor's,Data Scientist,Large,SaaS,Bangalore,Hybrid,4.0,3310000
+6.7,30,Bachelor's,ML Engineer,Startup,SaaS,Bangalore,Hybrid,10.0,2895000
+3.4,30,Bachelor's,Data Engineer,Medium,FinTech,Chennai,Remote,5.0,4030000
+4.1,30,Bachelor's,Full Stack Engineer,Large,Banking,Pune,Hybrid,6.0,2275000
+6.8,29,Bachelor's,ML Engineer,Medium,E-commerce,Mumbai,Remote,6.0,2980000
+3.9,25,Bachelor's,Frontend Engineer,Small,Banking,Hyderabad,Hybrid,2.0,1565000
+2.1,31,Master's,Data Scientist,Large,Product,Bangalore,Hybrid,7.0,3275000
+0.9,21,Bachelor's,Software Engineer,Enterprise,Banking,Chennai,Remote,2.0,1475000
+5.7,33,Bachelor's,DevOps Engineer,Medium,IT Services,Bangalore,Remote,5.0,2825000
+12.2,37,Bachelor's,Software Engineer,Large,Consulting,Bangalore,Hybrid,9.0,3685000
+7.4,38,Master's,Backend Engineer,Large,IT Services,Mumbai,Hybrid,8.0,2435000
+2.1,27,Bachelor's,Backend Engineer,Small,FinTech,Bangalore,On-site,3.0,2415000
+3.0,32,Master's,Software Engineer,Enterprise,Product,Bangalore,On-site,2.0,1950000
+4.4,30,,Software Engineer,Small,Product,Chennai,On-site,4.0,2085000
+17.0,44,Bachelor's,ML Engineer,Large,SaaS,Pune,Hybrid,10.0,4405000
+17.6,47,Bootcamp,Full Stack Engineer,Startup,E-commerce,Bangalore,Remote,10.0,4065000
+16.3,41,Bachelor's,Frontend Engineer,Small,Consulting,Hyderabad,Hybrid,13.0,2840000
+6.2,36,Bachelor's,ML Engineer,Medium,Healthcare,Delhi NCR,Hybrid,4.0,2820000
+25.0,48,Bachelor's,Software Engineer,Medium,Consulting,Bangalore,Hybrid,16.0,5060000
+3.2,31,Diploma,Frontend Engineer,Enterprise,FinTech,Bangalore,Hybrid,6.0,2365000
+4.2,34,Master's,Software Engineer,Enterprise,SaaS,Mumbai,Remote,8.0,2845000
+10.2,39,Master's,Backend Engineer,Startup,Healthcare,Mumbai,Remote,8.0,3450000
+6.8,40,Diploma,DevOps Engineer,Small,Banking,Ahmedabad,Remote,9.0,2730000
+7.1,31,Bachelor's,Backend Engineer,Medium,E-commerce,Hyderabad,Remote,7.0,1700000
+2.5,24,Diploma,Data Scientist,Medium,IT Services,Bangalore,On-site,6.0,2735000
+5.4,28,Bachelor's,Software Engineer,Medium,Consulting,Mumbai,Remote,3.0,2380000
+3.2,32,Master's,Software Engineer,Enterprise,Consulting,Mumbai,Hybrid,2.0,2555000
+1.7,30,Bachelor's,Backend Engineer,Large,Product,Bangalore,On-site,6.0,2255000
+3.5,30,Bachelor's,Full Stack Engineer,Startup,E-commerce,Mumbai,Hybrid,6.0,1210000
+6.8,29,Bootcamp,Data Scientist,Medium,Healthcare,Bangalore,Hybrid,8.0,3205000
+9.1,38,Bachelor's,Frontend Engineer,Large,Banking,Chennai,Hybrid,7.0,2730000
+0.9,23,Diploma,DevOps Engineer,Medium,Consulting,Chennai,Hybrid,7.0,1545000
+5.5,36,Bachelor's,Software Engineer,Startup,Product,Pune,Hybrid,6.0,1980000
+5.2,42,Master's,Software Engineer,Medium,Healthcare,Ahmedabad,On-site,7.0,2195000
+6.6,34,Diploma,ML Engineer,Medium,IT Services,Ahmedabad,Hybrid,8.0,3505000
+2.2,31,Bachelor's,DevOps Engineer,Small,Consulting,Bangalore,On-site,8.0,2270000
+2.2,27,Bootcamp,Backend Engineer,Large,Product,Hyderabad,On-site,4.0,1415000
+12.4,33,Master's,DevOps Engineer,Small,Consulting,Mumbai,Hybrid,8.0,2490000
+2.8,27,Master's,Full Stack Engineer,Medium,FinTech,Bangalore,Hybrid,2.0,3620000
+4.1,27,Bachelor's,DevOps Engineer,Medium,Consulting,Hyderabad,Hybrid,9.0,2880000
+4.4,26,Master's,Full Stack Engineer,Enterprise,Consulting,Hyderabad,,7.0,3075000
+3.3,36,Master's,DevOps Engineer,Startup,Healthcare,Ahmedabad,Hybrid,6.0,1765000
+7.8,35,Bachelor's,Full Stack Engineer,Startup,Consulting,Pune,Hybrid,14.0,2970000
+7.4,35,Bachelor's,Data Engineer,Small,FinTech,Delhi NCR,On-site,8.0,3035000
+5.0,30,Bachelor's,DevOps Engineer,Medium,Product,Hyderabad,Hybrid,4.0,1770000
+3.4,29,PhD,Data Engineer,Small,IT Services,Bangalore,Hybrid,5.0,2990000
+4.7,35,Bachelor's,Full Stack Engineer,Large,FinTech,Chennai,Hybrid,4.0,3140000
+5.9,32,Master's,Backend Engineer,Small,Consulting,Bangalore,Hybrid,6.0,2550000
+3.0,31,Diploma,Frontend Engineer,Startup,Product,Bangalore,Hybrid,5.0,1260000
+8.2,34,Bachelor's,Backend Engineer,Medium,Healthcare,Hyderabad,On-site,7.0,2420000
+10.7,36,Bachelor's,Full Stack Engineer,Large,SaaS,Delhi NCR,Hybrid,6.0,2785000
+13.8,35,Master's,Backend Engineer,Enterprise,Product,Hyderabad,Hybrid,13.0,4815000
+13.3,33,Bachelor's,Data Engineer,Large,Product,Bangalore,Hybrid,11.0,3580000
+4.4,30,Master's,Data Engineer,Medium,Product,Hyderabad,Remote,6.0,2775000
+6.1,33,Master's,Full Stack Engineer,Large,Healthcare,Bangalore,Remote,8.0,2785000
+4.9,27,Master's,Data Scientist,Large,IT Services,Bangalore,On-site,7.0,2120000
+4.9,31,Bachelor's,DevOps Engineer,Small,FinTech,Mumbai,Hybrid,7.0,2965000
+4.7,31,Master's,DevOps Engineer,Medium,Consulting,Bangalore,On-site,7.0,2440000
+5.6,25,Master's,Full Stack Engineer,Large,Banking,Hyderabad,Remote,7.0,3315000
+11.9,35,Bachelor's,Full Stack Engineer,Small,Banking,Mumbai,Hybrid,11.0,3005000
+7.0,35,Master's,Frontend Engineer,Large,Consulting,Delhi NCR,Hybrid,9.0,2445000
+2.1,30,Bootcamp,Frontend Engineer,Medium,Product,Hyderabad,Hybrid,5.0,570000
+10.4,33,Master's,Software Engineer,Medium,Consulting,Hyderabad,Hybrid,8.0,1980000
+6.5,34,Bachelor's,Full Stack Engineer,Startup,SaaS,Bangalore,Hybrid,10.0,3725000
+7.9,38,Bachelor's,Data Scientist,Large,Banking,Ahmedabad,On-site,7.0,3890000
+6.9,36,Bachelor's,DevOps Engineer,Enterprise,Healthcare,Bangalore,Hybrid,8.0,3400000
+7.1,33,Bachelor's,Data Engineer,Startup,SaaS,Bangalore,Remote,8.0,2730000
+7.3,32,Bachelor's,Backend Engineer,Medium,Consulting,Pune,Remote,6.0,2305000
+1.1,25,Diploma,Software Engineer,Startup,Consulting,Bangalore,Hybrid,3.0,1495000
+7.8,36,Bachelor's,Software Engineer,Startup,Product,Bangalore,Hybrid,7.0,2570000
+3.2,30,PhD,Full Stack Engineer,Enterprise,SaaS,Bangalore,Hybrid,4.0,3235000
+3.8,33,Bachelor's,Backend Engineer,Medium,E-commerce,Mumbai,Hybrid,3.0,2290000
+5.6,33,Bachelor's,Software Engineer,Medium,Consulting,Mumbai,Hybrid,5.0,1945000
+15.2,45,,DevOps Engineer,Small,Product,Mumbai,On-site,11.0,3795000
+2.4,29,Bachelor's,Data Scientist,Enterprise,Banking,Delhi NCR,Hybrid,8.0,2760000
+5.5,35,PhD,Full Stack Engineer,Small,Banking,Hyderabad,Hybrid,8.0,2305000
+4.6,34,Diploma,Data Scientist,Large,Healthcare,Kolkata,Hybrid,2.0,2175000
+10.3,34,Bootcamp,Software Engineer,Small,Product,Delhi NCR,On-site,10.0,2775000
+4.5,25,Bachelor's,Software Engineer,Startup,IT Services,Chennai,Hybrid,5.0,1475000
+6.6,39,Master's,Backend Engineer,Large,Banking,Delhi NCR,On-site,8.0,3800000
+2.4,30,Bachelor's,Backend Engineer,Startup,Healthcare,Hyderabad,Remote,5.0,1500000
+11.5,32,Bootcamp,DevOps Engineer,Large,Healthcare,Hyderabad,Hybrid,9.0,3885000
+1.6,26,Master's,Backend Engineer,Small,IT Services,Pune,Hybrid,5.0,605000
+7.7,37,Bachelor's,ML Engineer,Large,IT Services,Bangalore,,7.0,3080000
+6.6,32,Bachelor's,Data Scientist,Large,Healthcare,Pune,Hybrid,10.0,2890000
+7.3,32,Bachelor's,Data Scientist,Large,FinTech,Bangalore,Hybrid,7.0,4540000
+1.6,33,Bachelor's,Full Stack Engineer,Startup,FinTech,Bangalore,Hybrid,7.0,1280000
+4.4,27,Bootcamp,Software Engineer,Large,SaaS,Kolkata,On-site,8.0,2115000
+10.0,34,PhD,Full Stack Engineer,Enterprise,Healthcare,Delhi NCR,Hybrid,10.0,4505000
+16.6,44,Diploma,ML Engineer,Small,Product,Mumbai,Remote,8.0,3905000
+5.2,33,Bachelor's,Software Engineer,Small,Product,Hyderabad,Hybrid,9.0,2185000
+9.4,38,,Data Scientist,Large,IT Services,Mumbai,Hybrid,7.0,3555000
+6.2,36,Bachelor's,Software Engineer,Startup,SaaS,Kolkata,Remote,8.0,2285000
+5.4,33,Master's,Data Engineer,Large,IT Services,Mumbai,Hybrid,4.0,3390000
+4.1,32,Bachelor's,Backend Engineer,Large,FinTech,Mumbai,Hybrid,3.0,3045000
+5.6,31,Bachelor's,ML Engineer,Startup,SaaS,Pune,Remote,10.0,3420000
+8.8,36,Master's,DevOps Engineer,Medium,SaaS,Hyderabad,Hybrid,6.0,3225000
+9.3,36,Bachelor's,Frontend Engineer,Medium,Consulting,Delhi NCR,Hybrid,10.0,2430000
+1.9,29,Bachelor's,Full Stack Engineer,Small,Product,Ahmedabad,,5.0,1315000
+3.8,33,Master's,Full Stack Engineer,Enterprise,IT Services,Pune,Hybrid,5.0,1725000
+2.3,31,Bachelor's,DevOps Engineer,Startup,Product,Pune,Remote,5.0,2030000
+5.8,32,Bootcamp,Data Engineer,Medium,Healthcare,Pune,On-site,4.0,1995000
+4.3,28,Master's,Data Engineer,Large,Healthcare,Pune,Hybrid,6.0,2220000
+7.1,34,PhD,Backend Engineer,Small,Banking,Ahmedabad,Remote,5.0,3005000
+7.5,34,Master's,DevOps Engineer,Large,Consulting,Delhi NCR,On-site,7.0,2500000
+0.6,28,Master's,Software Engineer,Startup,Banking,Hyderabad,Remote,6.0,1865000
+5.6,40,Master's,DevOps Engineer,Medium,Product,Hyderabad,,7.0,2580000
+12.0,37,Bootcamp,Full Stack Engineer,Startup,SaaS,Pune,Hybrid,6.0,3605000
+3.8,32,Master's,Software Engineer,Large,Product,Bangalore,On-site,7.0,2570000
+3.7,34,Bachelor's,Data Engineer,Large,Banking,Pune,On-site,6.0,2670000
+10.7,38,Bachelor's,Full Stack Engineer,Large,SaaS,Chennai,Remote,8.0,3610000
+9.6,44,Master's,Data Scientist,Enterprise,Product,Delhi NCR,On-site,10.0,4260000
+2.5,28,Bachelor's,Backend Engineer,Large,Consulting,Bangalore,Hybrid,5.0,2190000
+9.0,37,Bachelor's,Full Stack Engineer,Large,SaaS,Delhi NCR,Hybrid,6.0,2635000
+3.0,27,Bachelor's,Full Stack Engineer,Medium,Product,Delhi NCR,Hybrid,9.0,2715000
+3.7,29,Master's,Software Engineer,Enterprise,Product,Hyderabad,Remote,6.0,2620000
+2.5,30,Bachelor's,ML Engineer,Large,FinTech,Mumbai,Remote,5.0,3350000
+1.9,31,Master's,DevOps Engineer,Enterprise,IT Services,Mumbai,Remote,4.0,2650000
+6.1,34,PhD,Data Scientist,Small,E-commerce,Chennai,Remote,9.0,2575000
+1.6,33,PhD,ML Engineer,Medium,FinTech,Bangalore,Remote,4.0,2645000
+6.2,32,Bachelor's,Software Engineer,Large,IT Services,Bangalore,On-site,4.0,2730000
+6.1,31,Master's,Software Engineer,Small,FinTech,Pune,Hybrid,5.0,2520000
+5.0,41,Master's,Frontend Engineer,Small,FinTech,Bangalore,On-site,9.0,3295000
+3.9,32,Bachelor's,Frontend Engineer,Enterprise,FinTech,Pune,On-site,7.0,2500000
+3.4,27,Master's,Frontend Engineer,Medium,Consulting,Delhi NCR,Hybrid,5.0,2330000
+2.3,26,Bachelor's,Data Engineer,Small,Consulting,Bangalore,Hybrid,8.0,2120000
+13.9,37,Diploma,ML Engineer,Small,Banking,Pune,On-site,12.0,3875000
+4.8,35,Bachelor's,Data Scientist,Medium,Product,Ahmedabad,Hybrid,6.0,2150000
+4.7,30,PhD,Software Engineer,Large,Banking,Pune,Hybrid,6.0,2845000
+2.6,30,Master's,Software Engineer,Enterprise,Product,Pune,On-site,6.0,2845000
+12.9,39,Bachelor's,Data Scientist,Enterprise,FinTech,Mumbai,Hybrid,8.0,4465000
+3.5,33,Master's,Software Engineer,Large,Product,Bangalore,Hybrid,6.0,2970000
+6.7,30,Bachelor's,Software Engineer,Large,E-commerce,Bangalore,On-site,8.0,3020000
+7.6,30,Master's,Software Engineer,Small,Banking,Delhi NCR,Hybrid,4.0,2795000
+6.1,33,Master's,DevOps Engineer,Enterprise,Consulting,Pune,On-site,6.0,3550000
+1.6,30,Bachelor's,Frontend Engineer,Small,Product,Hyderabad,Remote,4.0,2045000
+8.7,36,Bachelor's,Full Stack Engineer,Startup,Consulting,Bangalore,Remote,10.0,2870000
+3.5,27,Master's,Data Engineer,Enterprise,SaaS,Chennai,Hybrid,2.0,2750000
+9.5,38,Bachelor's,Frontend Engineer,Enterprise,Consulting,Bangalore,Remote,8.0,3005000
+5.3,29,Bootcamp,Software Engineer,Small,SaaS,Delhi NCR,On-site,5.0,2120000
+7.9,33,Master's,Frontend Engineer,Large,Consulting,Hyderabad,Remote,9.0,3000000
+12.4,36,Master's,Software Engineer,Medium,Product,Mumbai,Hybrid,9.0,4175000
+8.5,40,Bachelor's,Backend Engineer,Small,Banking,Bangalore,Remote,11.0,3685000
+8.0,37,Master's,ML Engineer,Small,FinTech,Bangalore,On-site,9.0,3315000
+9.0,38,Bootcamp,Backend Engineer,Startup,Product,Mumbai,Hybrid,7.0,3380000
+2.9,34,Bachelor's,Data Scientist,Medium,IT Services,Delhi NCR,Remote,6.0,1915000
+9.8,46,Bachelor's,DevOps Engineer,Medium,Product,Bangalore,Remote,8.0,3235000
+4.6,25,Bachelor's,Data Engineer,Medium,Consulting,Pune,Hybrid,8.0,2710000
+4.7,29,Bachelor's,Data Engineer,Small,FinTech,Pune,On-site,3.0,2995000
+5.9,30,Master's,Frontend Engineer,Enterprise,E-commerce,Bangalore,On-site,5.0,3170000
+4.2,28,Bachelor's,Backend Engineer,Large,SaaS,Mumbai,Hybrid,7.0,3160000
+2.4,25,Master's,Software Engineer,Enterprise,Product,Bangalore,Hybrid,8.0,3100000
+5.6,31,Bachelor's,DevOps Engineer,Startup,IT Services,Pune,Remote,2.0,2470000
+4.7,27,Bachelor's,Backend Engineer,Large,Healthcare,Bangalore,Hybrid,9.0,3120000
+4.6,32,Bachelor's,Data Scientist,Large,IT Services,Pune,Hybrid,6.0,1630000
+5.2,32,PhD,ML Engineer,Small,SaaS,Hyderabad,Remote,3.0,3925000
+0.7,29,Master's,Full Stack Engineer,Small,IT Services,Pune,Hybrid,2.0,1580000
+4.6,33,Bachelor's,Frontend Engineer,Small,Healthcare,Pune,On-site,3.0,1375000
+13.4,42,Master's,Backend Engineer,Small,Consulting,Kolkata,Remote,10.0,2740000
+12.7,38,Bachelor's,Frontend Engineer,Medium,FinTech,Pune,Remote,10.0,3915000
+5.8,40,Bachelor's,ML Engineer,Small,Healthcare,Chennai,Remote,8.0,2425000
+5.6,33,Bachelor's,Backend Engineer,Small,FinTech,Bangalore,Remote,5.0,3100000
+0.5,21,Diploma,Data Scientist,Large,Banking,Hyderabad,Remote,2.0,2085000
+3.7,27,Master's,Backend Engineer,Startup,Product,Bangalore,Hybrid,5.0,2165000
+8.9,29,Master's,DevOps Engineer,Small,SaaS,Pune,Remote,8.0,2805000
+4.2,31,Bachelor's,Software Engineer,Large,Product,Delhi NCR,Hybrid,6.0,2635000
+11.0,37,Bachelor's,Data Engineer,Small,IT Services,Chennai,On-site,,2440000
+10.5,35,Master's,Data Scientist,Small,Product,Mumbai,On-site,11.0,3730000
+3.6,37,Bachelor's,DevOps Engineer,Small,Product,Mumbai,Hybrid,4.0,1700000
+6.1,35,Bootcamp,Frontend Engineer,Startup,SaaS,Bangalore,Remote,5.0,2390000
+14.1,43,Master's,Frontend Engineer,Medium,SaaS,Bangalore,Remote,9.0,4515000
+1.6,25,Bachelor's,Frontend Engineer,Startup,Banking,Chennai,Remote,7.0,1670000
+4.2,27,Master's,Full Stack Engineer,Small,IT Services,Bangalore,On-site,6.0,1760000
+1.4,28,Diploma,Backend Engineer,Enterprise,Consulting,Bangalore,On-site,3.0,1315000
+2.8,30,Bachelor's,DevOps Engineer,Enterprise,SaaS,Kolkata,Hybrid,7.0,2420000
+16.7,37,Master's,DevOps Engineer,Small,Consulting,Ahmedabad,Hybrid,16.0,4090000
+4.2,30,Bootcamp,Data Scientist,Small,E-commerce,Mumbai,Hybrid,6.0,2515000
+0.9,27,Bachelor's,Data Scientist,Medium,FinTech,Hyderabad,Hybrid,7.0,1895000
+2.4,28,Bootcamp,Backend Engineer,Large,Product,Chennai,On-site,7.0,2125000
+1.3,25,Bachelor's,Data Scientist,Large,E-commerce,Bangalore,Remote,3.0,2980000
+6.2,31,Master's,ML Engineer,Startup,Banking,Pune,Hybrid,7.0,2930000
+7.5,33,Master's,ML Engineer,Startup,Product,Hyderabad,Hybrid,5.0,2280000
+9.9,37,Master's,Frontend Engineer,Medium,IT Services,Kolkata,Remote,8.0,2695000
+8.6,37,Master's,Software Engineer,Enterprise,E-commerce,Kolkata,Hybrid,7.0,4015000
+1.6,32,Master's,Data Engineer,Enterprise,Product,Mumbai,On-site,4.0,1955000
+7.2,33,Bachelor's,Backend Engineer,Startup,Healthcare,Bangalore,Remote,6.0,2690000
+5.0,30,Bachelor's,DevOps Engineer,Medium,Product,Pune,Hybrid,6.0,2385000
+10.8,39,Bachelor's,Software Engineer,Startup,Product,Bangalore,Hybrid,10.0,3355000
+9.3,38,Master's,Backend Engineer,Large,Banking,Chennai,Remote,8.0,3565000
+18.1,43,Bachelor's,Software Engineer,Enterprise,Product,Bangalore,Remote,8.0,5170000
+2.6,32,Bachelor's,DevOps Engineer,Medium,Product,Bangalore,Remote,4.0,2470000
+2.3,32,Bootcamp,ML Engineer,Startup,Banking,Delhi NCR,Remote,2.0,2555000
+3.8,35,Bachelor's,Full Stack Engineer,Medium,Product,Pune,Hybrid,6.0,2105000
+5.2,38,Bachelor's,ML Engineer,Medium,SaaS,Chennai,On-site,7.0,2590000
+3.3,27,Bachelor's,Frontend Engineer,Large,SaaS,Bangalore,Hybrid,6.0,2255000
+2.7,29,Bachelor's,Data Scientist,Small,Product,Chennai,On-site,4.0,955000
+6.9,33,Master's,Frontend Engineer,Enterprise,E-commerce,Bangalore,Hybrid,8.0,3505000
+3.8,30,Bachelor's,Backend Engineer,Small,Product,Bangalore,Hybrid,5.0,3285000
+3.2,27,Bachelor's,ML Engineer,Startup,Healthcare,Pune,Hybrid,3.0,2045000
+1.6,23,Diploma,Software Engineer,Small,Product,Bangalore,Remote,6.0,2100000
+0.5,27,PhD,Software Engineer,,IT Services,Mumbai,Hybrid,6.0,1235000
+13.0,37,Master's,Software Engineer,Small,Product,Bangalore,,12.0,3810000
+12.7,40,Bootcamp,Full Stack Engineer,Large,Banking,Bangalore,On-site,8.0,4315000
+9.5,33,Bootcamp,ML Engineer,Startup,Product,Delhi NCR,Hybrid,11.0,4245000
+8.0,31,Bachelor's,Software Engineer,Startup,Product,Bangalore,Remote,7.0,3540000
+3.6,31,Master's,Full Stack Engineer,Startup,FinTech,Mumbai,On-site,7.0,2875000
+8.3,35,Master's,Software Engineer,Startup,E-commerce,Delhi NCR,Remote,,2865000
+2.1,31,Bachelor's,ML Engineer,Enterprise,IT Services,Bangalore,On-site,4.0,2465000
+6.0,40,Bachelor's,DevOps Engineer,Enterprise,Product,Delhi NCR,On-site,2.0,2610000
+2.9,30,Bachelor's,Full Stack Engineer,Startup,Product,Hyderabad,On-site,5.0,1040000
+8.3,36,Master's,DevOps Engineer,Large,Consulting,Hyderabad,On-site,8.0,2560000
+14.7,37,Master's,Backend Engineer,Large,FinTech,Bangalore,Remote,10.0,4855000
+2.4,24,Master's,Full Stack Engineer,Enterprise,SaaS,Chennai,Hybrid,9.0,2455000
+3.7,36,Bachelor's,Software Engineer,Small,IT Services,Mumbai,Hybrid,3.0,975000
+5.9,29,Bachelor's,Full Stack Engineer,Small,SaaS,Pune,Hybrid,6.0,2410000
+1.0,24,Bachelor's,Data Engineer,Medium,Product,Ahmedabad,Remote,3.0,1425000
+1.3,28,Master's,Full Stack Engineer,Enterprise,FinTech,Hyderabad,Remote,3.0,1965000
+14.4,41,Bootcamp,Data Scientist,Large,Banking,Kolkata,Hybrid,13.0,3735000
+6.9,30,Bootcamp,Software Engineer,,Consulting,Delhi NCR,Hybrid,10.0,4100000
+3.4,29,Bootcamp,DevOps Engineer,Small,Healthcare,Kolkata,Hybrid,4.0,1250000
+5.4,36,PhD,Backend Engineer,Large,Consulting,Kolkata,On-site,5.0,2775000
+3.8,27,Diploma,Backend Engineer,Enterprise,Consulting,Ahmedabad,On-site,3.0,890000
+6.0,28,Bachelor's,Full Stack Engineer,Medium,SaaS,Bangalore,Hybrid,9.0,2150000
+4.0,34,Bachelor's,Frontend Engineer,Large,Consulting,Chennai,Remote,8.0,1960000
+5.1,33,Bachelor's,Data Scientist,Medium,IT Services,Chennai,Hybrid,6.0,2105000
+8.8,33,Bachelor's,ML Engineer,Medium,Consulting,Mumbai,Hybrid,5.0,3295000
+8.4,29,Bachelor's,Software Engineer,Medium,Product,Hyderabad,Remote,5.0,2560000
+13.9,38,Bachelor's,Software Engineer,Large,Consulting,Ahmedabad,Remote,11.0,2940000
+7.3,34,Diploma,Software Engineer,Enterprise,Product,Bangalore,Hybrid,8.0,3240000
+5.7,36,Bachelor's,Data Engineer,Medium,E-commerce,Pune,Remote,2.0,2240000
+15.2,38,Diploma,DevOps Engineer,Small,Product,Pune,Hybrid,10.0,4380000
+4.8,31,Master's,Backend Engineer,Medium,Healthcare,Bangalore,Remote,9.0,2700000
+0.6,29,Master's,ML Engineer,Startup,SaaS,Delhi NCR,Remote,4.0,2080000
+9.5,28,Master's,DevOps Engineer,Small,FinTech,Bangalore,Remote,11.0,5105000
+6.7,37,Bachelor's,Data Engineer,Startup,Product,Delhi NCR,Hybrid,8.0,2615000
+5.5,28,Master's,Full Stack Engineer,Medium,FinTech,Chennai,Hybrid,4.0,2975000
+9.7,37,Bachelor's,Backend Engineer,Startup,SaaS,Hyderabad,Hybrid,8.0,3340000
+4.0,31,,Data Engineer,Small,Healthcare,Delhi NCR,Remote,6.0,2400000
+0.6,31,Bachelor's,Backend Engineer,Large,Product,Bangalore,On-site,2.0,2115000
+9.8,38,Bachelor's,Backend Engineer,Small,E-commerce,Chennai,Hybrid,6.0,2930000
+3.3,21,Master's,Full Stack Engineer,Large,FinTech,Ahmedabad,Hybrid,8.0,2645000
+2.5,26,Master's,ML Engineer,Enterprise,Consulting,Bangalore,Hybrid,3.0,2440000
+0.7,28,Bachelor's,ML Engineer,Medium,Product,Delhi NCR,On-site,6.0,2185000
+9.3,35,Master's,Data Scientist,Small,IT Services,Pune,On-site,7.0,3630000
+0.3,28,Bachelor's,Backend Engineer,Small,Product,Mumbai,Hybrid,4.0,2160000
+12.3,42,Master's,Backend Engineer,Medium,Product,Delhi NCR,Hybrid,11.0,4050000
+4.3,33,Bachelor's,DevOps Engineer,Medium,Product,Pune,Remote,5.0,2785000
+9.6,35,Bachelor's,Backend Engineer,Startup,E-commerce,Mumbai,Hybrid,9.0,2725000
+7.4,27,Bachelor's,Software Engineer,Medium,FinTech,Bangalore,Hybrid,3.0,2970000
+17.0,42,Bachelor's,Full Stack Engineer,Medium,Consulting,Hyderabad,Remote,13.0,4265000
+7.3,35,Bachelor's,ML Engineer,Small,FinTech,Chennai,On-site,2.0,3555000
+12.0,35,Bachelor's,Full Stack Engineer,Large,Healthcare,Bangalore,On-site,9.0,3350000
+3.6,32,,Software Engineer,Startup,Consulting,Mumbai,Hybrid,7.0,1485000
+1.3,31,Bachelor's,Frontend Engineer,Small,IT Services,Bangalore,On-site,6.0,2285000
+10.6,38,Master's,Backend Engineer,Large,Consulting,Chennai,Hybrid,6.0,3220000
+1.3,21,Bachelor's,Data Engineer,Small,Product,Mumbai,Hybrid,2.0,2605000
+9.2,31,Master's,Software Engineer,Large,IT Services,Pune,On-site,7.0,2890000
+2.2,35,Bootcamp,Full Stack Engineer,Medium,SaaS,Bangalore,Hybrid,5.0,2330000
+6.8,31,Bachelor's,Backend Engineer,Small,Consulting,Pune,Hybrid,3.0,1920000
+17.2,37,Bootcamp,Frontend Engineer,Enterprise,SaaS,Ahmedabad,Hybrid,12.0,4555000
+8.8,40,Bachelor's,Backend Engineer,Small,E-commerce,Pune,Remote,9.0,3530000
+4.8,31,Bachelor's,Software Engineer,Small,Consulting,Pune,Hybrid,6.0,1245000
+7.5,38,Master's,Backend Engineer,Enterprise,SaaS,Delhi NCR,Hybrid,8.0,3470000
+3.7,31,Master's,Data Scientist,Large,Banking,Hyderabad,Hybrid,6.0,3125000
+21.4,50,PhD,ML Engineer,Large,Consulting,Pune,Remote,13.0,4985000
+3.1,31,Bachelor's,Frontend Engineer,Startup,Healthcare,Hyderabad,Remote,2.0,1170000
+5.2,34,Master's,Backend Engineer,Startup,FinTech,Bangalore,Hybrid,7.0,3445000
+8.2,43,Bachelor's,Software Engineer,Large,Product,Delhi NCR,Remote,6.0,3635000
+7.2,37,Bachelor's,Software Engineer,Small,IT Services,Chennai,Hybrid,6.0,1780000
+7.7,29,Bachelor's,Software Engineer,Small,E-commerce,Kolkata,Hybrid,8.0,2405000
+3.8,32,Diploma,Software Engineer,Large,Healthcare,Chennai,On-site,9.0,1370000
+4.6,35,Bachelor's,Frontend Engineer,Small,Healthcare,Pune,Remote,6.0,1430000
+10.3,41,PhD,Software Engineer,Startup,E-commerce,Hyderabad,On-site,10.0,3240000
+9.9,35,Master's,Full Stack Engineer,Startup,Consulting,Mumbai,Hybrid,6.0,2895000
+7.3,38,Master's,Software Engineer,Medium,IT Services,Ahmedabad,Hybrid,8.0,1865000
+13.0,43,Master's,Software Engineer,Large,Healthcare,Delhi NCR,On-site,10.0,3415000
+10.5,46,PhD,Full Stack Engineer,Enterprise,Healthcare,Pune,Hybrid,11.0,3340000
+9.7,34,Bachelor's,Data Scientist,Startup,FinTech,Delhi NCR,Hybrid,7.0,3560000
+1.3,26,Bachelor's,Backend Engineer,Small,Consulting,Delhi NCR,Hybrid,4.0,455000
+7.2,33,Master's,Full Stack Engineer,Medium,Product,Kolkata,Hybrid,9.0,2305000
+6.4,31,,Full Stack Engineer,Medium,Consulting,Delhi NCR,On-site,7.0,1480000
+14.1,37,Bachelor's,DevOps Engineer,Medium,Product,Pune,Hybrid,8.0,2605000
+5.0,22,Bachelor's,Software Engineer,Enterprise,Healthcare,Hyderabad,On-site,11.0,1720000
+6.0,31,Bachelor's,Frontend Engineer,Medium,SaaS,Pune,Hybrid,5.0,2425000
+2.2,30,Bachelor's,Full Stack Engineer,Medium,Consulting,Hyderabad,On-site,5.0,2210000
+2.6,27,Bachelor's,Full Stack Engineer,Enterprise,Consulting,Ahmedabad,On-site,6.0,2475000
+14.1,47,Bootcamp,Software Engineer,Startup,Healthcare,Pune,Remote,11.0,2350000
+7.7,34,Bachelor's,ML Engineer,Enterprise,Product,Pune,Remote,7.0,3670000
+17.2,48,Diploma,Data Scientist,,IT Services,Hyderabad,Hybrid,11.0,3280000
+4.9,32,Diploma,Software Engineer,Medium,FinTech,Mumbai,Hybrid,6.0,2070000
+1.6,31,Bachelor's,DevOps Engineer,Enterprise,Product,Pune,Hybrid,2.0,2085000
+4.4,32,Master's,Data Scientist,Medium,Product,Bangalore,On-site,10.0,3550000
+3.8,35,Master's,ML Engineer,Medium,IT Services,Chennai,On-site,5.0,2400000
+9.0,36,Master's,Software Engineer,Small,Consulting,Hyderabad,Hybrid,9.0,2345000
+8.7,37,Bachelor's,Backend Engineer,Large,Healthcare,Pune,Hybrid,7.0,3295000
+8.0,36,Bachelor's,Software Engineer,Medium,Product,Bangalore,Remote,7.0,2120000
+20.6,46,Bachelor's,Backend Engineer,Small,Product,Mumbai,Hybrid,12.0,4155000
+12.5,40,Master's,Software Engineer,Large,SaaS,Delhi NCR,Remote,7.0,3620000
+2.8,37,Diploma,Full Stack Engineer,Large,Product,Chennai,Hybrid,5.0,2025000
+10.8,36,Master's,Software Engineer,Medium,Product,Bangalore,Hybrid,8.0,3575000
+5.7,34,Master's,Backend Engineer,Startup,E-commerce,Ahmedabad,Hybrid,9.0,2275000
+4.8,36,Diploma,Software Engineer,Medium,SaaS,Delhi NCR,Hybrid,4.0,2200000
+13.5,44,Master's,Software Engineer,Startup,Consulting,Hyderabad,Hybrid,9.0,3140000
+2.6,29,Bachelor's,Software Engineer,Startup,Product,Bangalore,Remote,3.0,2130000
+10.3,28,Bootcamp,Software Engineer,Medium,IT Services,Hyderabad,Remote,12.0,2885000
+9.2,38,Bachelor's,Software Engineer,Startup,Healthcare,Chennai,On-site,6.0,2165000
+2.6,21,Bachelor's,Backend Engineer,Small,SaaS,Hyderabad,On-site,6.0,2090000
+1.2,33,Master's,Frontend Engineer,Large,Banking,Pune,Hybrid,6.0,2310000
+5.3,32,Bootcamp,Software Engineer,Small,Banking,Delhi NCR,Remote,6.0,2010000
+11.6,42,Bachelor's,Backend Engineer,Enterprise,FinTech,Chennai,Hybrid,6.0,3850000
+7.2,31,Master's,Frontend Engineer,Enterprise,Consulting,Mumbai,Hybrid,5.0,5460000
+13.8,35,Bachelor's,Data Scientist,Medium,Banking,Delhi NCR,Hybrid,12.0,3525000
+6.9,34,Bachelor's,ML Engineer,Enterprise,Banking,Bangalore,Remote,5.0,4510000
+14.4,41,Bachelor's,Software Engineer,Enterprise,IT Services,Chennai,Hybrid,11.0,2960000
+3.5,28,Master's,Data Scientist,Small,E-commerce,Hyderabad,Remote,6.0,2170000
+8.0,35,Bootcamp,Backend Engineer,Large,Consulting,Bangalore,Hybrid,8.0,2605000
+4.1,40,Bachelor's,Full Stack Engineer,Startup,E-commerce,Ahmedabad,Remote,7.0,2835000
+5.1,35,Bachelor's,Full Stack Engineer,Large,Healthcare,Bangalore,Hybrid,4.0,2415000
+6.0,36,Bachelor's,Full Stack Engineer,Medium,FinTech,Bangalore,Hybrid,5.0,2845000
+7.2,37,Bachelor's,Backend Engineer,Startup,SaaS,Mumbai,Remote,9.0,2820000
+3.1,35,Master's,Software Engineer,Small,E-commerce,Hyderabad,Hybrid,,1945000
+7.7,34,Master's,ML Engineer,Enterprise,Product,Bangalore,Hybrid,2.0,3690000
+5.8,25,Master's,Data Scientist,Small,E-commerce,Mumbai,On-site,8.0,2775000
+1.7,28,Bachelor's,Software Engineer,Small,Healthcare,Delhi NCR,On-site,3.0,250000
+1.0,30,Master's,Software Engineer,Small,IT Services,Chennai,Remote,5.0,1185000
+11.6,35,Bachelor's,Backend Engineer,Medium,FinTech,Bangalore,On-site,12.0,4060000
+5.0,31,Bachelor's,ML Engineer,Large,E-commerce,Mumbai,Hybrid,6.0,3560000
+1.5,26,Bootcamp,Software Engineer,Large,FinTech,Chennai,Hybrid,7.0,2590000
+15.9,48,Master's,DevOps Engineer,Medium,E-commerce,Bangalore,Hybrid,11.0,4470000
+8.2,37,Bootcamp,ML Engineer,Small,Product,Bangalore,Hybrid,11.0,3840000
+7.1,36,Bootcamp,Full Stack Engineer,Startup,SaaS,Bangalore,Remote,5.0,2305000
+2.9,32,Master's,Data Scientist,Medium,IT Services,Pune,On-site,5.0,2170000
+1.6,28,Bootcamp,Backend Engineer,Large,E-commerce,Bangalore,Hybrid,6.0,1980000
+6.4,34,Bachelor's,Software Engineer,Large,E-commerce,Delhi NCR,Hybrid,6.0,2225000
+5.5,28,Bachelor's,Backend Engineer,Medium,Product,Ahmedabad,Hybrid,9.0,2335000
+2.3,21,Bachelor's,Software Engineer,Medium,Healthcare,Bangalore,Remote,4.0,2540000
+2.2,29,Bachelor's,Software Engineer,Medium,FinTech,Mumbai,Remote,9.0,2510000
+2.1,30,Bachelor's,Frontend Engineer,Medium,Banking,Bangalore,Hybrid,,2840000
+2.0,33,Bachelor's,Data Scientist,Medium,Product,Bangalore,Hybrid,5.0,1975000
+3.4,35,Master's,Software Engineer,Large,Banking,Delhi NCR,On-site,7.0,2955000
+7.1,39,PhD,Full Stack Engineer,Medium,Consulting,Pune,Hybrid,10.0,2520000
+7.9,31,Master's,Software Engineer,Enterprise,Healthcare,Ahmedabad,Hybrid,5.0,2920000
+5.4,31,Bachelor's,Frontend Engineer,Medium,Healthcare,Mumbai,On-site,4.0,2260000
+6.2,34,Master's,Backend Engineer,Startup,Consulting,Bangalore,Remote,9.0,2965000
+8.2,44,Bachelor's,Data Scientist,Small,FinTech,Pune,Hybrid,8.0,3270000
+0.8,32,Bachelor's,Backend Engineer,Medium,SaaS,Bangalore,Hybrid,4.0,1730000
+6.5,37,Bachelor's,Software Engineer,Medium,Healthcare,Chennai,Remote,7.0,4055000
+12.9,38,Bachelor's,DevOps Engineer,Medium,Product,Delhi NCR,Remote,5.0,4515000
+4.9,28,Bachelor's,Data Scientist,Large,FinTech,Hyderabad,Remote,6.0,2755000
+11.3,41,PhD,Software Engineer,Small,Consulting,Pune,Remote,8.0,2280000
+4.9,28,Master's,Data Scientist,Large,Healthcare,Delhi NCR,Hybrid,8.0,3095000
+8.5,34,Master's,Full Stack Engineer,Large,Healthcare,Delhi NCR,Remote,10.0,3230000
+7.0,33,Bachelor's,Data Engineer,Medium,Product,Bangalore,Hybrid,8.0,3130000
+2.1,34,PhD,Full Stack Engineer,Medium,Healthcare,Bangalore,Remote,6.0,2670000
+2.5,28,Master's,Frontend Engineer,Small,Banking,Bangalore,Remote,2.0,1860000
+14.4,32,Bachelor's,DevOps Engineer,Medium,Banking,Pune,Hybrid,12.0,3810000
+9.8,38,Master's,Backend Engineer,Large,Product,Pune,Remote,10.0,3615000
+5.2,29,,Full Stack Engineer,Enterprise,Consulting,Bangalore,On-site,9.0,3595000
+4.7,31,Bachelor's,Backend Engineer,Medium,FinTech,Pune,Hybrid,10.0,2745000
+2.9,29,Bachelor's,ML Engineer,Small,Product,Pune,Remote,2.0,1550000
+7.4,33,Master's,Frontend Engineer,Large,FinTech,Bangalore,Remote,7.0,3080000
+3.1,32,Bachelor's,Backend Engineer,Large,Product,Kolkata,Hybrid,4.0,2075000
+4.2,25,Bachelor's,Software Engineer,Small,Product,Mumbai,Hybrid,6.0,1695000
+3.4,28,Bachelor's,ML Engineer,Large,Healthcare,Hyderabad,On-site,6.0,1705000
+9.4,38,Diploma,Data Scientist,Startup,Consulting,Pune,Hybrid,8.0,2775000
+5.0,29,Bachelor's,Data Engineer,Startup,Banking,Hyderabad,Hybrid,8.0,2635000
+6.2,27,Bachelor's,ML Engineer,Startup,Product,Chennai,Hybrid,5.0,2365000
+2.1,31,Bachelor's,Data Engineer,Startup,E-commerce,Mumbai,On-site,3.0,1890000
+3.4,34,Bootcamp,Backend Engineer,Enterprise,FinTech,Pune,Hybrid,3.0,2635000
+6.3,33,Master's,DevOps Engineer,Medium,SaaS,Kolkata,Hybrid,6.0,3045000
+1.3,21,Bootcamp,Software Engineer,Small,SaaS,Chennai,Hybrid,2.0,1555000
+4.7,34,Bachelor's,Full Stack Engineer,Medium,FinTech,Chennai,On-site,6.0,1255000
+5.5,26,Bachelor's,Backend Engineer,Medium,Healthcare,Bangalore,Hybrid,6.0,2500000
+1.9,29,Master's,Data Scientist,Small,Consulting,Bangalore,On-site,3.0,2060000
+11.0,34,Bachelor's,Data Scientist,Startup,E-commerce,Delhi NCR,,11.0,3110000
+7.1,30,PhD,Data Scientist,Large,Product,Pune,Remote,7.0,3460000
+5.0,30,Bootcamp,ML Engineer,Startup,FinTech,Delhi NCR,On-site,8.0,3095000
+3.2,29,Bachelor's,DevOps Engineer,Large,Product,Delhi NCR,Hybrid,5.0,2545000
+1.2,25,Diploma,Full Stack Engineer,Small,SaaS,Hyderabad,Hybrid,4.0,2180000
+10.4,39,Master's,DevOps Engineer,Large,FinTech,Hyderabad,Hybrid,8.0,4530000
+3.9,29,Bachelor's,Backend Engineer,Large,Healthcare,Pune,On-site,6.0,2090000
+1.6,32,Master's,Backend Engineer,Startup,FinTech,Hyderabad,Hybrid,6.0,1965000
+3.1,31,Bachelor's,Data Engineer,Startup,Consulting,Delhi NCR,Hybrid,5.0,385000
+7.7,32,PhD,Data Engineer,Enterprise,Product,Delhi NCR,Remote,9.0,3725000
+6.6,30,Bachelor's,Data Scientist,Medium,IT Services,Pune,Hybrid,5.0,1690000
+2.3,23,Bachelor's,Full Stack Engineer,Large,SaaS,Delhi NCR,On-site,7.0,2395000
+11.6,39,Master's,ML Engineer,Startup,Product,Pune,Hybrid,8.0,3690000
+1.6,27,Bachelor's,Data Engineer,Small,Banking,Delhi NCR,Remote,6.0,2250000
+13.2,31,Bachelor's,Full Stack Engineer,Medium,FinTech,Bangalore,On-site,10.0,4740000
+6.4,31,Master's,DevOps Engineer,Enterprise,Product,Delhi NCR,On-site,10.0,3445000
+4.2,28,Bachelor's,Software Engineer,Small,E-commerce,Delhi NCR,Hybrid,4.0,3015000
